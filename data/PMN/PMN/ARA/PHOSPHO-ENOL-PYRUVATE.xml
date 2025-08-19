@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='26.0' xml:base='http://pmn.plantcyc.org/getxml?ARA:PHOSPHO-ENOL-PYRUVATE'><metadata><url>http://pmn.plantcyc.org/</url>
+<service_name>getxml</service_name>
+<query>ARA:PHOSPHO-ENOL-PYRUVATE</query>
+<num_results>1</num_results>
+<PGDB orgid='ARA' version='17.2.0'><species datatype='string'>Arabidopsis thaliana</species>
+<strain datatype='string'>col</strain>
+</PGDB>
+</metadata>
+<Compound ID='ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE' detail='full'><parent><Compound resource='getxml?ARA:Monocarboxylates' orgid='ARA' frameid='Monocarboxylates' class='true'/></parent>
+<cml><molecule id='PHOSPHO-ENOL-PYRUVATE' title='phosphoenolpyruvate' formalCharge='-3'><atomArray><atom id='PHOSPHO-ENOL-PYRUVATE-atom1' elementType='C' x2='-1496.0' y2='1462.0'/><atom id='PHOSPHO-ENOL-PYRUVATE-atom2' elementType='C' x2='-2211.0' y2='1874.0'/><atom id='PHOSPHO-ENOL-PYRUVATE-atom3' elementType='C' x2='-2926.0' y2='1462.0'/><atom id='PHOSPHO-ENOL-PYRUVATE-atom4' elementType='O' x2='-3640.0' y2='1874.0' formalCharge='-1'/><atom id='PHOSPHO-ENOL-PYRUVATE-atom5' elementType='O' x2='-2926.0' y2='637.0'/><atom id='PHOSPHO-ENOL-PYRUVATE-atom6' elementType='O' x2='-1386.0' y2='3524.0' formalCharge='-1'/><atom id='PHOSPHO-ENOL-PYRUVATE-atom7' elementType='O' x2='-3036.0' y2='3524.0' formalCharge='-1'/><atom id='PHOSPHO-ENOL-PYRUVATE-atom8' elementType='O' x2='-2211.0' y2='4350.0'/><atom id='PHOSPHO-ENOL-PYRUVATE-atom9' elementType='O' x2='-2211.0' y2='2700.0'/><atom id='PHOSPHO-ENOL-PYRUVATE-atom10' elementType='P' x2='-2211.0' y2='3524.0'/></atomArray>
+<bondArray><bond id='PHOSPHO-ENOL-PYRUVATE-bond1' atomRefs='PHOSPHO-ENOL-PYRUVATE-atom3 PHOSPHO-ENOL-PYRUVATE-atom2' order='1'/><bond id='PHOSPHO-ENOL-PYRUVATE-bond2' atomRefs='PHOSPHO-ENOL-PYRUVATE-atom5 PHOSPHO-ENOL-PYRUVATE-atom3' order='2'/><bond id='PHOSPHO-ENOL-PYRUVATE-bond3' atomRefs='PHOSPHO-ENOL-PYRUVATE-atom8 PHOSPHO-ENOL-PYRUVATE-atom10' order='2'/><bond id='PHOSPHO-ENOL-PYRUVATE-bond4' atomRefs='PHOSPHO-ENOL-PYRUVATE-atom7 PHOSPHO-ENOL-PYRUVATE-atom10' order='1'/><bond id='PHOSPHO-ENOL-PYRUVATE-bond5' atomRefs='PHOSPHO-ENOL-PYRUVATE-atom1 PHOSPHO-ENOL-PYRUVATE-atom2' order='2'/><bond id='PHOSPHO-ENOL-PYRUVATE-bond6' atomRefs='PHOSPHO-ENOL-PYRUVATE-atom2 PHOSPHO-ENOL-PYRUVATE-atom9' order='1'/><bond id='PHOSPHO-ENOL-PYRUVATE-bond7' atomRefs='PHOSPHO-ENOL-PYRUVATE-atom6 PHOSPHO-ENOL-PYRUVATE-atom10' order='1'/><bond id='PHOSPHO-ENOL-PYRUVATE-bond8' atomRefs='PHOSPHO-ENOL-PYRUVATE-atom4 PHOSPHO-ENOL-PYRUVATE-atom3' order='1'/><bond id='PHOSPHO-ENOL-PYRUVATE-bond9' atomRefs='PHOSPHO-ENOL-PYRUVATE-atom9 PHOSPHO-ENOL-PYRUVATE-atom10' order='1'/></bondArray>
+<formula concise='C 3 H 2 O 6 P 1'/><float title='molecularWeight' units='g/mol'>165.019</float>
+<string title='smiles'>C=C(OP([O-])([O-])=O)C([O-])=O</string>
+</molecule>
+</cml>
+<common-name datatype='string'>phospho&lt;i&gt;enol&lt;/i&gt;pyruvate</common-name>
+<appears-in-left-side-of><Reaction resource='getxml?ARA:KDO-8PSYNTH-RXN' orgid='ARA' frameid='KDO-8PSYNTH-RXN'/><Reaction resource='getxml?ARA:PHOSPHOENOLPYRUVATE-PHOSPHATASE-RXN' orgid='ARA' frameid='PHOSPHOENOLPYRUVATE-PHOSPHATASE-RXN'/><Reaction resource='getxml?ARA:DAHPSYN-RXN' orgid='ARA' frameid='DAHPSYN-RXN'/><Reaction resource='getxml?ARA:2.5.1.19-RXN' orgid='ARA' frameid='2.5.1.19-RXN'/></appears-in-left-side-of>
+<inchi-key datatype='string'>InChIKey=DTBNBXWJWCWCIK-UHFFFAOYSA-K</inchi-key>
+<dblink><dblink-db>REFMET</dblink-db>
+<dblink-oid>Phosphoenolpyruvic acid</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>https://www.metabolomicsworkbench.org/databases/refmet/refmet_details.php?REFMET_NAME=Phosphoenolpyruvic acid</dblink-URL>
+</dblink>
+<dblink><dblink-db>BIGG</dblink-db>
+<dblink-oid>pep</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://bigg.ucsd.edu/universal/metabolites/pep</dblink-URL>
+</dblink>
+<dblink><dblink-db>HMDB</dblink-db>
+<dblink-oid>HMDB00263</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.hmdb.ca/metabolites/HMDB00263</dblink-URL>
+</dblink>
+<dblink><dblink-db>LIGAND-CPD</dblink-db>
+<dblink-oid>c00074</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.genome.ad.jp/dbget-bin/www_bget?c00074</dblink-URL>
+</dblink>
+<dblink><dblink-db>BIGG</dblink-db>
+<dblink-oid>33756</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://bigg.ucsd.edu/universal/metabolites/33756</dblink-URL>
+</dblink>
+<dblink><dblink-db>CHEMSPIDER</dblink-db>
+<dblink-oid>2907208</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.chemspider.com/2907208</dblink-URL>
+</dblink>
+<dblink><dblink-db>CHEBI</dblink-db>
+<dblink-oid>58702</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:58702</dblink-URL>
+</dblink>
+<dblink><dblink-db>CAS</dblink-db>
+<dblink-oid>73-89-2</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.commonchemistry.org/ChemicalDetail.aspx?ref=73-89-2</dblink-URL>
+</dblink>
+<dblink><dblink-db>PUBCHEM</dblink-db>
+<dblink-oid>3674425</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?cid=3674425</dblink-URL>
+</dblink>
+<dblink><dblink-db>CAS</dblink-db>
+<dblink-oid>138-08-9</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.commonchemistry.org/ChemicalDetail.aspx?ref=138-08-9</dblink-URL>
+</dblink>
+<dblink><dblink-db>LIGAND-CPD</dblink-db>
+<dblink-oid>C00074</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.genome.ad.jp/dbget-bin/www_bget?C00074</dblink-URL>
+</dblink>
+<monoisotopic-mw datatype='float' units='Daltons'>167.98238</monoisotopic-mw>
+<appears-in-right-side-of><Reaction resource='getxml?ARA:4.4.1.19-RXN' orgid='ARA' frameid='4.4.1.19-RXN'/><Reaction resource='getxml?ARA:4.1.1.32-RXN' orgid='ARA' frameid='4.1.1.32-RXN'/><Reaction resource='getxml?ARA:PEPCARBOX-RXN' orgid='ARA' frameid='PEPCARBOX-RXN'/><Reaction resource='getxml?ARA:PEPDEPHOS-RXN' orgid='ARA' frameid='PEPDEPHOS-RXN'/><Reaction resource='getxml?ARA:PEPSYNTH-RXN' orgid='ARA' frameid='PEPSYNTH-RXN'/><Reaction resource='getxml?ARA:PYRUVATEORTHOPHOSPHATE-DIKINASE-RXN' orgid='ARA' frameid='PYRUVATEORTHOPHOSPHATE-DIKINASE-RXN'/><Reaction resource='getxml?ARA:PEPCARBOXYKIN-RXN' orgid='ARA' frameid='PEPCARBOXYKIN-RXN'/><Reaction resource='getxml?ARA:2PGADEHYDRAT-RXN' orgid='ARA' frameid='2PGADEHYDRAT-RXN'/></appears-in-right-side-of>
+<comment datatype='string'>Metabolite profiling provides evidence that Arabidopsis thaliana leaf tissue contains a metabolite that can be mapped to this compound (&lt;A href=&quot; http://www.plantmetabolomics.org &quot;&gt;NSF2010 Metabolomics&lt;/A&gt;). Samples were subjected to LC-MS analysis and compound identities were assigned in the Shulaev lab (see &lt;A href=&quot;http://plantmetabolomics.org/tutorials/protocols.php&quot;&gt;protocols &lt;/A&gt;).</comment>
+<gibbs-0 datatype='float' units='kcal/mol'>-293.83633</gibbs-0>
+<molecular-weight datatype='float' units='Daltons'>165.019</molecular-weight>
+<inchi datatype='string'>InChI=1S/C3H5O6P/c1-2(3(4)5)9-10(6,7)8/h1H2,(H,4,5)(H2,6,7,8)/p-3</inchi>
+<synonym datatype='string'>2-(phosphooxy)- 2-propenoate</synonym>
+<synonym datatype='string'>2-(phosphonooxy)- 2-propenoate</synonym>
+<synonym datatype='string'>P-enol-pyr</synonym>
+<synonym datatype='string'>P-enol-pyruvate</synonym>
+<synonym datatype='string'>P-&lt;i&gt;enol&lt;/i&gt;-pyruvate</synonym>
+<synonym datatype='string'>P-&lt;i&gt;enol&lt;/i&gt;-pyr</synonym>
+<synonym datatype='string'>PEP</synonym>
+<regulates><Regulation ID='ARA:REG-7378' orgid='ARA' frameid='REG-7378' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></regulator>
+<mode datatype='string'>-</mode>
+</Regulation>
+<Regulation ID='ARA:REG0-7199' orgid='ARA' frameid='REG0-7199' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></regulator>
+<mode datatype='string'>-</mode>
+</Regulation>
+<Regulation ID='ARA:REG-8038' orgid='ARA' frameid='REG-8038' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></regulator>
+<mode datatype='string'>-</mode>
+</Regulation>
+<Regulation ID='ARA:REG0-6859' orgid='ARA' frameid='REG0-6859' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></regulator>
+<mode datatype='string'>+</mode>
+</Regulation>
+<Regulation ID='ARA:REG-11601' orgid='ARA' frameid='REG-11601' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></regulator>
+<mode datatype='string'>-</mode>
+</Regulation>
+<Regulation ID='ARA:REG0-8397' orgid='ARA' frameid='REG0-8397' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></regulator>
+<mode datatype='string'>-</mode>
+</Regulation>
+<Regulation ID='ARA:REG-8020' orgid='ARA' frameid='REG-8020' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></regulator>
+<mode datatype='string'>-</mode>
+</Regulation>
+<Regulation ID='ARA:REG0-10744' orgid='ARA' frameid='REG0-10744' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></regulator>
+<mode datatype='string'>-</mode>
+</Regulation>
+<Regulation ID='ARA:REG0-10661' orgid='ARA' frameid='REG0-10661' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></regulator>
+<mode datatype='string'>-</mode>
+</Regulation>
+<Regulation ID='ARA:REG0-6847' orgid='ARA' frameid='REG0-6847' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></regulator>
+<mode datatype='string'>+</mode>
+</Regulation>
+<Regulation ID='ARA:REG0-8813' orgid='ARA' frameid='REG0-8813' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></regulator>
+<mode datatype='string'>-</mode>
+</Regulation>
+<Regulation ID='ARA:REG0-8814' orgid='ARA' frameid='REG0-8814' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></regulator>
+<mode datatype='string'>+</mode>
+</Regulation>
+<Regulation ID='ARA:REG0-10237' orgid='ARA' frameid='REG0-10237' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></regulator>
+<mode datatype='string'>-</mode>
+</Regulation>
+<Regulation ID='ARA:REGQT-536' orgid='ARA' frameid='REGQT-536' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></regulator>
+<regulated-entity><Enzymatic-Reaction ID='ARA:ENZRXNQT-12854' orgid='ARA' frameid='ENZRXNQT-12854' detail='low'><common-name datatype='string'>malate dehydrogenase, NAD-requiring</common-name>
+<enzyme><Protein resource='getxml?ARA:CPLXQT-53' orgid='ARA' frameid='CPLXQT-53'/></enzyme>
+<synonym datatype='string'>NAD-dependent malic enzyme</synonym>
+<reaction><Reaction resource='getxml?ARA:1.1.1.39-RXN' orgid='ARA' frameid='1.1.1.39-RXN'/></reaction>
+</Enzymatic-Reaction>
+</regulated-entity>
+<mode datatype='string'>+</mode>
+</Regulation>
+<Regulation ID='ARA:REGQT-524' orgid='ARA' frameid='REGQT-524' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></regulator>
+<regulated-entity><Enzymatic-Reaction ID='ARA:ENZRXNQT-12855' orgid='ARA' frameid='ENZRXNQT-12855' detail='low'><common-name datatype='string'>malate dehydrogenase, NAD-requiring</common-name>
+<enzyme><Protein resource='getxml?ARA:CPLXQT-54' orgid='ARA' frameid='CPLXQT-54'/></enzyme>
+<synonym datatype='string'>NAD malic enzyme</synonym>
+<reaction><Reaction resource='getxml?ARA:1.1.1.39-RXN' orgid='ARA' frameid='1.1.1.39-RXN'/></reaction>
+</Enzymatic-Reaction>
+</regulated-entity>
+<mode datatype='string'>+</mode>
+</Regulation>
+</regulates>
+</Compound>
+</ptools-xml>

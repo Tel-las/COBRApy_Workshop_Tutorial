@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='26.0' xml:base='http://pmn.plantcyc.org/getxml?ARA:CHORISMATE-SYNTHASE-RXN'><metadata><url>http://pmn.plantcyc.org/</url>
+<service_name>getxml</service_name>
+<query>ARA:CHORISMATE-SYNTHASE-RXN</query>
+<num_results>1</num_results>
+<PGDB orgid='ARA' version='17.2.0'><species datatype='string'>Arabidopsis thaliana</species>
+<strain datatype='string'>col</strain>
+</PGDB>
+</metadata>
+<Reaction ID='ARA:CHORISMATE-SYNTHASE-RXN' orgid='ARA' frameid='CHORISMATE-SYNTHASE-RXN' detail='full'><parent><Reaction resource='getxml?ARA:Chemical-Reactions' orgid='ARA' frameid='Chemical-Reactions' class='true'/></parent>
+<parent><Reaction resource='getxml?ARA:Small-Molecule-Reactions' orgid='ARA' frameid='Small-Molecule-Reactions' class='true'/></parent>
+<right><Compound resource='getxml?ARA:Pi' orgid='ARA' frameid='Pi'/></right>
+<right><Compound resource='getxml?ARA:CHORISMATE' orgid='ARA' frameid='CHORISMATE'/></right>
+<physiologically-relevant datatype='boolean'>true</physiologically-relevant>
+<reaction-direction>PHYSIOL-LEFT-TO-RIGHT</reaction-direction>
+<gibbs-0 datatype='float' units='kcal/mol'>3.4264526</gibbs-0>
+<enzymatic-reaction><Enzymatic-Reaction ID='ARA:ENZRXNQT-27488' orgid='ARA' frameid='ENZRXNQT-27488' detail='low'><enzyme><Protein resource='getxml?ARA:AT1G48850-MONOMER' orgid='ARA' frameid='AT1G48850-MONOMER'/></enzyme>
+<reaction><Reaction resource='#ARA:CHORISMATE-SYNTHASE-RXN' orgid='ARA' frameid='CHORISMATE-SYNTHASE-RXN'/></reaction>
+<common-name datatype='string'>chorismate synthase</common-name>
+</Enzymatic-Reaction>
+</enzymatic-reaction>
+<synonym datatype='string'>5-enolpyruvylshikimate-3-phosphate phospholyase</synonym>
+<ec-number>EC-4.2.3.5<official>T</official>
+</ec-number>
+<in-pathway><Pathway resource='getxml?ARA:PWY-6163' orgid='ARA' frameid='PWY-6163'/></in-pathway>
+<left><Compound resource='getxml?ARA:3-ENOLPYRUVYL-SHIKIMATE-5P' orgid='ARA' frameid='3-ENOLPYRUVYL-SHIKIMATE-5P'/></left>
+</Reaction>
+</ptools-xml>

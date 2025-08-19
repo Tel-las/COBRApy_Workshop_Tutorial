@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='26.0' xml:base='http://pmn.plantcyc.org/getxml?ARA:CHORISMATE'><metadata><url>http://pmn.plantcyc.org/</url>
+<service_name>getxml</service_name>
+<query>ARA:CHORISMATE</query>
+<num_results>1</num_results>
+<PGDB orgid='ARA' version='17.2.0'><species datatype='string'>Arabidopsis thaliana</species>
+<strain datatype='string'>col</strain>
+</PGDB>
+</metadata>
+<Compound ID='ARA:CHORISMATE' orgid='ARA' frameid='CHORISMATE' detail='full'><parent><Compound resource='getxml?ARA:dicarboxylate' orgid='ARA' frameid='dicarboxylate' class='true'/></parent>
+<cml><molecule id='CHORISMATE' title='chorismate' formalCharge='-2'><atomArray><atom id='CHORISMATE-atom1' elementType='C' x2='1412.0' y2='1650.0'/><atom id='CHORISMATE-atom2' elementType='C' x2='4270.0' y2='1650.0'/><atom id='CHORISMATE-atom3' elementType='C' x2='4270.0' y2='2475.0'/><atom id='CHORISMATE-atom4' elementType='C' x2='2841.0' y2='1650.0'/><atom id='CHORISMATE-atom5' elementType='C' x2='1412.0' y2='2475.0'/><atom id='CHORISMATE-atom6' elementType='C' x2='3556.0' y2='1238.0'/><atom id='CHORISMATE-atom7' elementType='C' x2='3556.0' y2='2888.0'/><atom id='CHORISMATE-atom8' elementType='C' x2='2841.0' y2='2475.0'/><atom id='CHORISMATE-atom9' elementType='C' x2='698.0' y2='2888.0'/><atom id='CHORISMATE-atom10' elementType='C' x2='3556.0' y2='413.0'/><atom id='CHORISMATE-atom11' elementType='O' x2='3556.0' y2='3712.0'/><atom id='CHORISMATE-atom12' elementType='O' x2='698.0' y2='3712.0'/><atom id='CHORISMATE-atom13' elementType='O' x2='0.0' y2='2475.0' formalCharge='-1'/><atom id='CHORISMATE-atom14' elementType='O' x2='2841.0' y2='0.0'/><atom id='CHORISMATE-atom15' elementType='O' x2='4270.0' y2='0.0' formalCharge='-1'/><atom id='CHORISMATE-atom16' elementType='O' x2='2127.0' y2='2888.0'/></atomArray>
+<bondArray><bond id='CHORISMATE-bond1' atomRefs='CHORISMATE-atom6 CHORISMATE-atom4' order='2'/><bond id='CHORISMATE-bond2' atomRefs='CHORISMATE-atom8 CHORISMATE-atom4' order='1'/><bond id='CHORISMATE-bond3' atomRefs='CHORISMATE-atom8 CHORISMATE-atom16' order='1'/><bond id='CHORISMATE-bond4' atomRefs='CHORISMATE-atom5 CHORISMATE-atom16' order='1'/><bond id='CHORISMATE-bond5' atomRefs='CHORISMATE-atom9 CHORISMATE-atom13' order='1'/><bond id='CHORISMATE-bond6' atomRefs='CHORISMATE-atom9 CHORISMATE-atom5' order='1'/><bond id='CHORISMATE-bond7' atomRefs='CHORISMATE-atom2 CHORISMATE-atom6' order='1'/><bond id='CHORISMATE-bond8' atomRefs='CHORISMATE-atom7 CHORISMATE-atom8' order='1'/><bond id='CHORISMATE-bond9' atomRefs='CHORISMATE-atom3 CHORISMATE-atom2' order='2'/><bond id='CHORISMATE-bond10' atomRefs='CHORISMATE-atom3 CHORISMATE-atom7' order='1'/><bond id='CHORISMATE-bond11' atomRefs='CHORISMATE-atom6 CHORISMATE-atom10' order='1'/><bond id='CHORISMATE-bond12' atomRefs='CHORISMATE-atom10 CHORISMATE-atom14' order='2'/><bond id='CHORISMATE-bond13' atomRefs='CHORISMATE-atom10 CHORISMATE-atom15' order='1'/><bond id='CHORISMATE-bond14' atomRefs='CHORISMATE-atom7 CHORISMATE-atom11' order='1'/><bond id='CHORISMATE-bond15' atomRefs='CHORISMATE-atom5 CHORISMATE-atom1' order='2'/><bond id='CHORISMATE-bond16' atomRefs='CHORISMATE-atom9 CHORISMATE-atom12' order='2'/></bondArray>
+<formula concise='C 10 H 8 O 6'/><float title='molecularWeight' units='g/mol'>224.17</float>
+<string title='smiles'>C=C(C(=O)[O-])O[C@H]1([C@H](O)\C=C/C(/C([O-])=O)=C\1)</string>
+</molecule>
+</cml>
+<inchi-key datatype='string'>InChIKey=WTFXTQVDAKGDEY-HTQZYQBOSA-L</inchi-key>
+<dblink><dblink-db>REFMET</dblink-db>
+<dblink-oid>Chorismic acid</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>https://www.metabolomicsworkbench.org/databases/refmet/refmet_details.php?REFMET_NAME=Chorismic acid</dblink-URL>
+</dblink>
+<dblink><dblink-db>BIGG</dblink-db>
+<dblink-oid>chor</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://bigg.ucsd.edu/universal/metabolites/chor</dblink-URL>
+</dblink>
+<dblink><dblink-db>HMDB</dblink-db>
+<dblink-oid>HMDB12199</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.hmdb.ca/metabolites/HMDB12199</dblink-URL>
+</dblink>
+<dblink><dblink-db>BIGG</dblink-db>
+<dblink-oid>34395</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://bigg.ucsd.edu/universal/metabolites/34395</dblink-URL>
+</dblink>
+<dblink><dblink-db>CHEMSPIDER</dblink-db>
+<dblink-oid>4573889</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.chemspider.com/4573889</dblink-URL>
+</dblink>
+<dblink><dblink-db>PUBCHEM</dblink-db>
+<dblink-oid>5460312</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?cid=5460312</dblink-URL>
+</dblink>
+<dblink><dblink-db>CHEBI</dblink-db>
+<dblink-oid>29748</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29748</dblink-URL>
+</dblink>
+<dblink><dblink-db>CAS</dblink-db>
+<dblink-oid>55508-12-8</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.commonchemistry.org/ChemicalDetail.aspx?ref=55508-12-8</dblink-URL>
+</dblink>
+<dblink><dblink-db>LIGAND-CPD</dblink-db>
+<dblink-oid>C00251</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.genome.ad.jp/dbget-bin/www_bget?C00251</dblink-URL>
+</dblink>
+<monoisotopic-mw datatype='float' units='Daltons'>226.04774</monoisotopic-mw>
+<appears-in-right-side-of><Reaction resource='getxml?ARA:CHORISMATE-SYNTHASE-RXN' orgid='ARA' frameid='CHORISMATE-SYNTHASE-RXN'/></appears-in-right-side-of>
+<comment datatype='string'>Metabolite profiling provides evidence that Arabidopsis thaliana leaf tissue contains a metabolite that can be mapped to this compound (&lt;A href=&quot; http://www.plantmetabolomics.org &quot;&gt;NSF2010 Metabolomics&lt;/A&gt;). Unique ions and retention times were compiled to generate a composite list that was then manually curated to remove redundancy in the Sumner lab. Putative identifications were then assigned to individual composite list components based upon accurate mass and/or relative retention times yielding a final composite [&lt;a href=&quot;http://www.springerlink.com/content/k8v0632383j8111u/&quot;&gt;Sumner07&lt;/a&gt;, &lt;a href=&quot;http://www.ncbi.nlm.nih.gov/pubmed/17156801&quot;&gt;Farag07&lt;/a&gt;, &lt;a href=&quot;http://www.ncbi.nlm.nih.gov/pubmed/15596476&quot;&gt;Broeckling05&lt;/a&gt;, &lt;a href=&quot;http://www.ncbi.nlm.nih.gov/pubmed/11830145&quot;&gt;Huhman02&lt;/a&gt;]. Quantitative data was extracted using the final composite list and MET-IDEA (see &lt;A href=&quot;http://lab.bcb.iastate.edu/projects/plantmetabolomics/General/protocols.php&quot;&gt;protocols &lt;/A&gt;).</comment>
+<gibbs-0 datatype='float' units='kcal/mol'>-95.44927</gibbs-0>
+<molecular-weight datatype='float' units='Daltons'>224.17</molecular-weight>
+<inchi datatype='string'>InChI=1S/C10H10O6/c1-5(9(12)13)16-8-4-6(10(14)15)2-3-7(8)11/h2-4,7-8,11H,1H2,(H,12,13)(H,14,15)/p-2/t7-,8-/m1/s1</inchi>
+<synonym datatype='string'>chorismic acid</synonym>
+<regulates><Regulation ID='ARA:REG-8580' orgid='ARA' frameid='REG-8580' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:CHORISMATE' orgid='ARA' frameid='CHORISMATE'/></regulator>
+<mode datatype='string'>-</mode>
+</Regulation>
+</regulates>
+<common-name datatype='string'>chorismate</common-name>
+<appears-in-left-side-of><Reaction resource='getxml?ARA:ISOCHORSYN-RXN' orgid='ARA' frameid='ISOCHORSYN-RXN'/><Reaction resource='getxml?ARA:PABASYN-RXN' orgid='ARA' frameid='PABASYN-RXN'/><Reaction resource='getxml?ARA:CHORISMATEMUT-RXN' orgid='ARA' frameid='CHORISMATEMUT-RXN'/><Reaction resource='getxml?ARA:ANTHRANSYN-RXN' orgid='ARA' frameid='ANTHRANSYN-RXN'/></appears-in-left-side-of>
+</Compound>
+</ptools-xml>

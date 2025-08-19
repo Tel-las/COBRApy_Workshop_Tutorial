@@ -1,0 +1,38 @@
+<ptools-xml ptools-version="26.0" xml:base="http://pmn.plantcyc.org/apixml?fn=genes-of-reaction%26id=ARA:3-DEHYDROQUINATE-DEHYDRATASE-RXN%26detail=FULL">
+  <metadata>
+    <url>http://pmn.plantcyc.org/</url>
+    <service_name>apixml</service_name>
+    <query>fn=genes-of-reaction&amp;id=ARA:3-DEHYDROQUINATE-DEHYDRATASE-RXN&amp;detail=FULL</query>
+    <num_results>1</num_results>
+    <PGDB orgid="ARA" version="17.2.0">
+      <species datatype="string">Arabidopsis thaliana</species>
+      <strain datatype="string">col</strain>
+    </PGDB>
+  </metadata>
+  <Gene ID="ARA:AT3G06350" orgid="ARA" frameid="AT3G06350" detail="full">
+    <parent>
+      <Gene resource="getxml?ARA:Unclassified-Genes" orgid="ARA" frameid="Unclassified-Genes" class="true" />
+    </parent>
+    <replicon>
+      <Genetic-Element resource="getxml?ARA:CHROMOSOME-3" orgid="ARA" frameid="CHROMOSOME-3" />
+    </replicon>
+    <product>
+      <Protein resource="getxml?ARA:AT3G06350-MONOMER" orgid="ARA" frameid="AT3G06350-MONOMER" />
+    </product>
+    <component-of />
+    <left-end-position datatype="integer">1924316</left-end-position>
+    <centisome-position datatype="float" units="CENTISOMES">8.198765</centisome-position>
+    <dblink>
+      <dblink-db>TAIR</dblink-db>
+      <dblink-oid>AT3G06350</dblink-oid>
+      <dblink-relationship>unification</dblink-relationship>
+      <dblink-URL>http://www.arabidopsis.org/servlets/TairObject?type=locus&amp;name=AT3G06350</dblink-URL>
+    </dblink>
+    <synonym datatype="string">MEE32</synonym>
+    <synonym datatype="string">EMB3004</synonym>
+    <synonym datatype="string">DHQ-SDH</synonym>
+    <common-name datatype="string">AT3G06350</common-name>
+    <accession-1 datatype="string">AT3G06350</accession-1>
+    <right-end-position datatype="integer">1927765</right-end-position>
+  </Gene>
+</ptools-xml>

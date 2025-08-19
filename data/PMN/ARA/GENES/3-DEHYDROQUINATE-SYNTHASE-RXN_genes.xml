@@ -1,0 +1,35 @@
+<ptools-xml ptools-version="26.0" xml:base="http://pmn.plantcyc.org/apixml?fn=genes-of-reaction%26id=ARA:3-DEHYDROQUINATE-SYNTHASE-RXN%26detail=FULL">
+  <metadata>
+    <url>http://pmn.plantcyc.org/</url>
+    <service_name>apixml</service_name>
+    <query>fn=genes-of-reaction&amp;id=ARA:3-DEHYDROQUINATE-SYNTHASE-RXN&amp;detail=FULL</query>
+    <num_results>1</num_results>
+    <PGDB orgid="ARA" version="17.2.0">
+      <species datatype="string">Arabidopsis thaliana</species>
+      <strain datatype="string">col</strain>
+    </PGDB>
+  </metadata>
+  <Gene ID="ARA:AT5G66120" orgid="ARA" frameid="AT5G66120" detail="full">
+    <parent>
+      <Gene resource="getxml?ARA:Unclassified-Genes" orgid="ARA" frameid="Unclassified-Genes" class="true" />
+    </parent>
+    <replicon>
+      <Genetic-Element resource="getxml?ARA:CHROMOSOME-5" orgid="ARA" frameid="CHROMOSOME-5" />
+    </replicon>
+    <product>
+      <Protein resource="getxml?ARA:AT5G66120-MONOMER" orgid="ARA" frameid="AT5G66120-MONOMER" />
+    </product>
+    <component-of />
+    <left-end-position datatype="integer">26448602</left-end-position>
+    <centisome-position datatype="float" units="CENTISOMES">97.98418</centisome-position>
+    <dblink>
+      <dblink-db>TAIR</dblink-db>
+      <dblink-oid>AT5G66120</dblink-oid>
+      <dblink-relationship>unification</dblink-relationship>
+      <dblink-URL>http://www.arabidopsis.org/servlets/TairObject?type=locus&amp;name=AT5G66120</dblink-URL>
+    </dblink>
+    <common-name datatype="string">AT5G66120</common-name>
+    <accession-1 datatype="string">AT5G66120</accession-1>
+    <right-end-position datatype="integer">26451004</right-end-position>
+  </Gene>
+</ptools-xml>

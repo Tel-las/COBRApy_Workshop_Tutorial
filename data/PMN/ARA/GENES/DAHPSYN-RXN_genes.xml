@@ -1,0 +1,86 @@
+<ptools-xml ptools-version="26.0" xml:base="http://pmn.plantcyc.org/apixml?fn=genes-of-reaction%26id=ARA:DAHPSYN-RXN%26detail=FULL">
+  <metadata>
+    <url>http://pmn.plantcyc.org/</url>
+    <service_name>apixml</service_name>
+    <query>fn=genes-of-reaction&amp;id=ARA:DAHPSYN-RXN&amp;detail=FULL</query>
+    <num_results>3</num_results>
+    <PGDB orgid="ARA" version="17.2.0">
+      <species datatype="string">Arabidopsis thaliana</species>
+      <strain datatype="string">col</strain>
+    </PGDB>
+  </metadata>
+  <Gene ID="ARA:AT4G39980" orgid="ARA" frameid="AT4G39980" detail="full">
+    <parent>
+      <Gene resource="getxml?ARA:Unclassified-Genes" orgid="ARA" frameid="Unclassified-Genes" class="true" />
+    </parent>
+    <replicon>
+      <Genetic-Element resource="getxml?ARA:CHROMOSOME-4" orgid="ARA" frameid="CHROMOSOME-4" />
+    </replicon>
+    <product>
+      <Protein resource="getxml?ARA:AT4G39980-MONOMER" orgid="ARA" frameid="AT4G39980-MONOMER" />
+    </product>
+    <component-of />
+    <left-end-position datatype="integer">18539570</left-end-position>
+    <centisome-position datatype="float" units="CENTISOMES">99.75536</centisome-position>
+    <dblink>
+      <dblink-db>TAIR</dblink-db>
+      <dblink-oid>AT4G39980</dblink-oid>
+      <dblink-relationship>unification</dblink-relationship>
+      <dblink-URL>http://www.arabidopsis.org/servlets/TairObject?type=locus&amp;name=AT4G39980</dblink-URL>
+    </dblink>
+    <dblink>
+      <dblink-db>ENTREZ</dblink-db>
+      <dblink-oid>M74819</dblink-oid>
+      <dblink-relationship>unification</dblink-relationship>
+      <dblink-URL>http://www.ncbi.nlm.nih.gov/nuccore/M74819</dblink-URL>
+    </dblink>
+    <common-name datatype="string">DHS1</common-name>
+    <accession-1 datatype="string">AT4G39980</accession-1>
+    <right-end-position datatype="integer">18542087</right-end-position>
+  </Gene>
+  <Gene ID="ARA:AT4G33510" orgid="ARA" frameid="AT4G33510" detail="full">
+    <parent>
+      <Gene resource="getxml?ARA:Unclassified-Genes" orgid="ARA" frameid="Unclassified-Genes" class="true" />
+    </parent>
+    <replicon>
+      <Genetic-Element resource="getxml?ARA:CHROMOSOME-4" orgid="ARA" frameid="CHROMOSOME-4" />
+    </replicon>
+    <product>
+      <Protein resource="getxml?ARA:AT4G33510-MONOMER" orgid="ARA" frameid="AT4G33510-MONOMER" />
+    </product>
+    <component-of />
+    <left-end-position datatype="integer">16116450</left-end-position>
+    <centisome-position datatype="float" units="CENTISOMES">86.717316</centisome-position>
+    <dblink>
+      <dblink-db>TAIR</dblink-db>
+      <dblink-oid>AT4G33510</dblink-oid>
+      <dblink-relationship>unification</dblink-relationship>
+      <dblink-URL>http://www.arabidopsis.org/servlets/TairObject?type=locus&amp;name=AT4G33510</dblink-URL>
+    </dblink>
+    <dblink>
+      <dblink-db>ENTREZ</dblink-db>
+      <dblink-oid>M74820</dblink-oid>
+      <dblink-relationship>unification</dblink-relationship>
+      <dblink-URL>http://www.ncbi.nlm.nih.gov/nuccore/M74820</dblink-URL>
+    </dblink>
+    <common-name datatype="string">DHS2</common-name>
+    <accession-1 datatype="string">AT4G33510</accession-1>
+    <right-end-position datatype="integer">16118800</right-end-position>
+  </Gene>
+  <Gene ID="ARA:AT1G22410" orgid="ARA" frameid="AT1G22410" detail="full">
+    <parent>
+      <Gene resource="getxml?ARA:Genes" orgid="ARA" frameid="Genes" class="true" />
+    </parent>
+    <product>
+      <Protein resource="getxml?ARA:AT1G22410-MONOMER" orgid="ARA" frameid="AT1G22410-MONOMER" />
+    </product>
+    <dblink>
+      <dblink-db>TAIR</dblink-db>
+      <dblink-oid>AT1G22410</dblink-oid>
+      <dblink-relationship>unification</dblink-relationship>
+      <dblink-URL>http://www.arabidopsis.org/servlets/TairObject?type=locus&amp;name=AT1G22410</dblink-URL>
+    </dblink>
+    <common-name datatype="string">AT1G22410</common-name>
+    <accession-1 datatype="string">AT1G22410</accession-1>
+  </Gene>
+</ptools-xml>

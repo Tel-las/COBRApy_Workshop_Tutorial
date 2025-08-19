@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='26.0' xml:base='http://pmn.plantcyc.org/getxml?ARA:ARO-PWY'><metadata><url>http://pmn.plantcyc.org/</url>
+<service_name>getxml</service_name>
+<query>ARA:ARO-PWY</query>
+<num_results>1</num_results>
+<PGDB orgid='ARA' version='17.2.0'><species datatype='string'>Arabidopsis thaliana</species>
+<strain datatype='string'>col</strain>
+</PGDB>
+</metadata>
+<Pathway ID='ARA:ARO-PWY' orgid='ARA' frameid='ARO-PWY' detail='full'><parent><Pathway resource='getxml?ARA:Chorismate-Biosynthesis' orgid='ARA' frameid='Chorismate-Biosynthesis' class='true'/></parent>
+<parent><Pathway resource='getxml?ARA:Super-Pathways' orgid='ARA' frameid='Super-Pathways' class='true'/></parent>
+<evidence><Evidence-Code ID='ARA:EV-EXP-TAS' orgid='ARA' frameid='EV-EXP-TAS' detail='full' class='true'><parent><Evidence-Code resource='getxml?ARA:EV-EXP' orgid='ARA' frameid='EV-EXP' class='true'/></parent>
+<comment datatype='string'>Traceable author statement to experimental support.  The assertion was made in a publication -- such as a review or 
+in another database -- that itself did not describe an experiment supporting the
+assertion.  However, the statement did reference another publication describing an experiment 
+that supports the assertion.  The difference between the codes EV-EXP-TAS and EV-AS-TAS 
+is that the former code is used when it is certain that experimental evidence supports the
+assertion, and the latter code is used when there is a possibility that an experiment was
+not done to support the assertion.
+In general, references to the primary literature are preferred,
+but this code can be used when the original article is difficult to locate.</comment>
+<common-name datatype='string'>Traceable author statement to experimental support</common-name>
+</Evidence-Code>
+<Publication ID='ARA:PUB-2279393' orgid='ARA' frameid='PUB-2279393' detail='full'><year datatype='integer'>1990</year>
+<pubmed-id datatype='string'>2279393</pubmed-id>
+<author datatype='string'>Bentley R</author>
+<source datatype='string'>Crit Rev Biochem Mol Biol 25(5);307-84</source>
+<title datatype='string'>The shikimate pathway--a metabolic tree with many branches.</title>
+</Publication>
+</evidence>
+<reaction-layout><Pathway resource='getxml?ARA:PWY-6163' orgid='ARA' frameid='PWY-6163'/><direction>L2R</direction>
+</reaction-layout>
+<reaction-layout><Pathway resource='getxml?ARA:PWY-6164' orgid='ARA' frameid='PWY-6164'/><direction>L2R</direction>
+</reaction-layout>
+<dblink><dblink-db>ECOCYC</dblink-db>
+<dblink-oid>ARO-PWY</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://biocyc.org/ECOLI/new-image?object=ARO-PWY</dblink-URL>
+</dblink>
+<comment datatype='string'>&lt;a href=&quot;/compound?orgid=ARA&amp;id=CHORISMATE&quot;&gt;Chorismate&lt;/a&gt; is an important intermediate that leads to the biosyntrhesis of several essential metabolites,
+including the aromatic amino acids &lt;a href=&quot;/compound?orgid=ARA&amp;id=PHE&quot;&gt;L-phenylalanine&lt;/a&gt;, &lt;a href=&quot;/compound?orgid=ARA&amp;id=TYR&quot;&gt;L-tyrosine&lt;/a&gt; and &lt;a href=&quot;/compound?orgid=ARA&amp;id=TRP&quot;&gt;L-tryptophan&lt;/a&gt;, vitamins E and K, ubiquinone and certain siderophores [&lt;a href=&quot;http://www.ncbi.nlm.nih.gov/pubmed/4200844&quot;&gt;Hoch73&lt;/a&gt;, &lt;a href=&quot;http://www.ncbi.nlm.nih.gov/pubmed/2279393&quot;&gt;Bentley90&lt;/a&gt;].
+&lt;p&gt;
+In this pathway, which is often referred to as &lt;b&gt;the shikimate pathway&lt;/b&gt;, chorismate is synthesized from the central metabolite &lt;a href=&quot;/compound?orgid=ARA&amp;id=ERYTHROSE-4P&quot;&gt;D-erythrose 4-phosphate&lt;/a&gt;. 
+The pathway is found in prokaryotes (mostly bacteria) and several eukaryotes, including ascomycete fungi, apicomplexans, plants and algae [&lt;a href=&quot;http://www.ncbi.nlm.nih.gov/pubmed/16963634&quot;&gt;Richards06&lt;/a&gt;]. The presence of the pathway in many parasites and pathogens, but not in metazoa, makes it a prime drug target [&lt;a href=&quot;http://www.ncbi.nlm.nih.gov/pubmed/17348836&quot;&gt;Dias07&lt;/a&gt;]. The broad-spectrum systemic herbicide &lt;a href=&quot;http://biocyc.org/META/new-image?object=CPD0-1308&quot;&gt;glyphosate&lt;/a&gt;, which is used to kill weeds (known best under the tradename Roundup) is an inhibitor of the enzyme &lt;a href=&quot;/ARA/NEW-IMAGE?type=REACTION&amp;object=2.5.1.19-RXN&quot;&gt;5-enolpyruvylshikimate-3-phosphate synthase&lt;/a&gt; (EC 2.5.1.19), which catalyzes a reaction in the pathway (the condensation of &lt;a href=&quot;/compound?orgid=ARA&amp;id=SHIKIMATE-5P&quot;&gt;shikimate 3-phosphate&lt;/a&gt; and &lt;a href=&quot;/compound?orgid=ARA&amp;id=PHOSPHO-ENOL-PYRUVATE&quot;&gt;phospho&lt;i&gt;enol&lt;/i&gt;pyruvate&lt;/a&gt; to form &lt;a href=&quot;/compound?orgid=ARA&amp;id=3-ENOLPYRUVYL-SHIKIMATE-5P&quot;&gt;5-enolpyruvoyl-shikimate 3-phosphate&lt;/a&gt;).
+&lt;p&gt;
+The organization and structure of the shikimate pathway enzymes varies between taxonomic groups [&lt;a href=&quot;http://www.ncbi.nlm.nih.gov/pubmed/2824247&quot;&gt;Coggins87&lt;/a&gt;], with a differential distribution of fused genes. In most prokaryotes the seven shikimate pathway enzymes are encoded as separate polypeptides. The plant enzymes (which are nucleus encoded, but assumed to function within the plastid) are also encoded as separate polypeptides, with the exception of AroD and AroE that have fused to a single bifunctional polypeptide.
+In contrast, all fungi, as well as the apicomplexan &lt;a href=&quot;http://biocyc.org/META/new-image?object=TAX-5811&quot;&gt;&lt;i&gt;Toxoplasma gondii&lt;/i&gt;&lt;/a&gt;, possess a pentafunctional supergene which includes conserved domains homologous to the genes (in fusion order) AroB, AroA, AroL/K, AroD, and AroE [&lt;a href=&quot;http://www.ncbi.nlm.nih.gov/pubmed/2825635&quot;&gt;Duncan87&lt;/a&gt;, &lt;a href=&quot;http://www.ncbi.nlm.nih.gov/pubmed/14711585&quot;&gt;Campbell04&lt;/a&gt;].
+&lt;p&gt;
+In &lt;a href=&quot;/ARA/NEW-IMAGE?object=TAX-562&quot;&gt;&lt;i&gt;Escherichia coli&lt;/i&gt;&lt;/a&gt;, the first reaction in the pathway is catalyzed by three separate enzymes, each of which is subject to feedback inhibition by one of the three amino acids that are synthesized from chorismate - &lt;a href=&quot;/compound?orgid=ARA&amp;id=PHE&quot;&gt;L-phenylalanine&lt;/a&gt;, &lt;a href=&quot;/compound?orgid=ARA&amp;id=TYR&quot;&gt;L-tyrosine&lt;/a&gt; and &lt;a href=&quot;/compound?orgid=ARA&amp;id=TRP&quot;&gt;L-tryptophan&lt;/a&gt;.
+The enzyme subject to regulation by tryptophan (encoded by &lt;a href=&quot;http://biocyc.org/META/new-image?object=EG10080&quot;&gt;aroH&lt;/a&gt;) cannot be inhibited more than 60 percent, ensuring that sufficient enzymatic activity is present to permit synthesis of the other four metabolites synthesized from chorismate even in the presence of all three amino acids [&lt;a href=&quot;/ARA/reference.html?type=CITATION-REFERENCE&amp;object=%5bPittard04%5d&quot;&gt;Pittard04&lt;/a&gt;].</comment>
+<reaction-ordering><Reaction resource='getxml?ARA:3-DEHYDROQUINATE-DEHYDRATASE-RXN' orgid='ARA' frameid='3-DEHYDROQUINATE-DEHYDRATASE-RXN'/><predecessor-reactions><Reaction resource='getxml?ARA:3-DEHYDROQUINATE-SYNTHASE-RXN' orgid='ARA' frameid='3-DEHYDROQUINATE-SYNTHASE-RXN'/></predecessor-reactions>
+</reaction-ordering>
+<sub-pathways><Pathway resource='getxml?ARA:PWY-6163' orgid='ARA' frameid='PWY-6163'/><Pathway resource='getxml?ARA:PWY-6164' orgid='ARA' frameid='PWY-6164'/></sub-pathways>
+<synonym datatype='string'>aromatic amino acid biosynthesis</synonym>
+<synonym datatype='string'>shikimate pathway</synonym>
+<pathway-link><Compound resource='getxml?ARA:ERYTHROSE-4P' orgid='ARA' frameid='ERYTHROSE-4P'/><link-target><Pathway resource='getxml?ARA:NONOXIPENT-PWY' orgid='ARA' frameid='NONOXIPENT-PWY'/></link-target>
+</pathway-link>
+<common-name datatype='string'>chorismate biosynthesis I</common-name>
+<reaction-list><Pathway resource='getxml?ARA:PWY-6163' orgid='ARA' frameid='PWY-6163'/><Pathway resource='getxml?ARA:PWY-6164' orgid='ARA' frameid='PWY-6164'/></reaction-list>
+<credits><revised><date datatype='date'>2006-05-09</date>
+<Person ID='ARA:ingraham' orgid='ARA' frameid='ingraham' detail='full'><affiliations><Organization ID='ARA:O0-3' orgid='ARA' frameid='O0-3' detail='full'><abbrev-name datatype='string'>UC Davis</abbrev-name>
+<common-name datatype='string'>University of California, Davis</common-name>
+</Organization>
+</affiliations>
+<middle-name datatype='string'>L</middle-name>
+<common-name datatype='string'>John L. Ingraham</common-name>
+<email datatype='string'>jingrah1@earthlink.net</email>
+</Person>
+<Organization resource='#ARA:O0-3' orgid='ARA' frameid='O0-3'/></revised>
+<revised><date datatype='date'>2009-08-04</date>
+<Person ID='ARA:caspi' orgid='ARA' frameid='caspi' detail='full'><affiliations><Organization ID='ARA:SRI' orgid='ARA' frameid='SRI' detail='full'><abbrev-name datatype='string'>SRI International</abbrev-name>
+<common-name datatype='string'>SRI International</common-name>
+<email datatype='string'>ptools-support@ai.sri.com</email>
+<url datatype='string'>http://bioinformatics.ai.sri.com/</url>
+</Organization>
+</affiliations>
+<common-name datatype='string'>Ron Caspi</common-name>
+<email datatype='string'>caspi@ai.sri.com</email>
+</Person>
+<Organization resource='#ARA:SRI' orgid='ARA' frameid='SRI'/></revised>
+</credits>
+</Pathway>
+</ptools-xml>

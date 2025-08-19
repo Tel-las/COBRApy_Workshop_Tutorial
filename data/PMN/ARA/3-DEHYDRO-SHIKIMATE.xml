@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='26.0' xml:base='http://pmn.plantcyc.org/getxml?ARA:3-DEHYDRO-SHIKIMATE'><metadata><url>http://pmn.plantcyc.org/</url>
+<service_name>getxml</service_name>
+<query>ARA:3-DEHYDRO-SHIKIMATE</query>
+<num_results>1</num_results>
+<PGDB orgid='ARA' version='17.2.0'><species datatype='string'>Arabidopsis thaliana</species>
+<strain datatype='string'>col</strain>
+</PGDB>
+</metadata>
+<Compound ID='ARA:3-DEHYDRO-SHIKIMATE' orgid='ARA' frameid='3-DEHYDRO-SHIKIMATE' detail='full'><cml><molecule id='3-DEHYDRO-SHIKIMATE' title='3-dehydroshikimate' formalCharge='-1'><atomArray><atom id='3-DEHYDRO-SHIKIMATE-atom1' elementType='C' x2='68760.0' y2='-87170.0'/><atom id='3-DEHYDRO-SHIKIMATE-atom2' elementType='C' x2='-74140.0' y2='-87170.0'/><atom id='3-DEHYDRO-SHIKIMATE-atom3' elementType='C' x2='-2690.0' y2='-128420.0'/><atom id='3-DEHYDRO-SHIKIMATE-atom4' elementType='C' x2='68760.0' y2='-4670.0'/><atom id='3-DEHYDRO-SHIKIMATE-atom5' elementType='C' x2='-74140.0' y2='-4670.0'/><atom id='3-DEHYDRO-SHIKIMATE-atom6' elementType='C' x2='-2690.0' y2='36580.0'/><atom id='3-DEHYDRO-SHIKIMATE-atom7' elementType='C' x2='-2690.0' y2='-210880.0'/><atom id='3-DEHYDRO-SHIKIMATE-atom8' elementType='O' x2='140200.0' y2='36580.0'/><atom id='3-DEHYDRO-SHIKIMATE-atom9' elementType='O' x2='-145580.0' y2='36580.0'/><atom id='3-DEHYDRO-SHIKIMATE-atom10' elementType='O' x2='-2690.0' y2='119080.0'/><atom id='3-DEHYDRO-SHIKIMATE-atom11' elementType='O' x2='68760.0' y2='-252130.0'/><atom id='3-DEHYDRO-SHIKIMATE-atom12' elementType='O' x2='-74140.0' y2='-252130.0' formalCharge='-1'/></atomArray>
+<bondArray><bond id='3-DEHYDRO-SHIKIMATE-bond1' atomRefs='3-DEHYDRO-SHIKIMATE-atom3 3-DEHYDRO-SHIKIMATE-atom2' order='1'/><bond id='3-DEHYDRO-SHIKIMATE-bond2' atomRefs='3-DEHYDRO-SHIKIMATE-atom4 3-DEHYDRO-SHIKIMATE-atom1' order='1'/><bond id='3-DEHYDRO-SHIKIMATE-bond3' atomRefs='3-DEHYDRO-SHIKIMATE-atom4 3-DEHYDRO-SHIKIMATE-atom6' order='1'/><bond id='3-DEHYDRO-SHIKIMATE-bond4' atomRefs='3-DEHYDRO-SHIKIMATE-atom6 3-DEHYDRO-SHIKIMATE-atom5' order='1'/><bond id='3-DEHYDRO-SHIKIMATE-bond5' atomRefs='3-DEHYDRO-SHIKIMATE-atom5 3-DEHYDRO-SHIKIMATE-atom2' order='1'/><bond id='3-DEHYDRO-SHIKIMATE-bond6' atomRefs='3-DEHYDRO-SHIKIMATE-atom1 3-DEHYDRO-SHIKIMATE-atom3' order='2'/><bond id='3-DEHYDRO-SHIKIMATE-bond7' atomRefs='3-DEHYDRO-SHIKIMATE-atom8 3-DEHYDRO-SHIKIMATE-atom4' order='2'/><bond id='3-DEHYDRO-SHIKIMATE-bond8' atomRefs='3-DEHYDRO-SHIKIMATE-atom7 3-DEHYDRO-SHIKIMATE-atom3' order='1'/><bond id='3-DEHYDRO-SHIKIMATE-bond9' atomRefs='3-DEHYDRO-SHIKIMATE-atom7 3-DEHYDRO-SHIKIMATE-atom11' order='2'/><bond id='3-DEHYDRO-SHIKIMATE-bond10' atomRefs='3-DEHYDRO-SHIKIMATE-atom7 3-DEHYDRO-SHIKIMATE-atom12' order='1'/><bond id='3-DEHYDRO-SHIKIMATE-bond11' atomRefs='3-DEHYDRO-SHIKIMATE-atom5 3-DEHYDRO-SHIKIMATE-atom9' order='1'/><bond id='3-DEHYDRO-SHIKIMATE-bond12' atomRefs='3-DEHYDRO-SHIKIMATE-atom6 3-DEHYDRO-SHIKIMATE-atom10' order='1'/></bondArray>
+<formula concise='C 7 H 7 O 5'/><float title='molecularWeight' units='g/mol'>171.129</float>
+<string title='smiles'>C([O-])(=O)C1(\C[C@@H](O)[C@H](O)C(=O)/C=1)</string>
+</molecule>
+</cml>
+<inchi-key datatype='string'>InChIKey=SLWWJZMPHJJOPH-PHDIDXHHSA-M</inchi-key>
+<dblink><dblink-db>REFMET</dblink-db>
+<dblink-oid>3-dehydroshikimate</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>https://www.metabolomicsworkbench.org/databases/refmet/refmet_details.php?REFMET_NAME=3-dehydroshikimate</dblink-URL>
+</dblink>
+<dblink><dblink-db>BIGG</dblink-db>
+<dblink-oid>3dhsk</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://bigg.ucsd.edu/universal/metabolites/3dhsk</dblink-URL>
+</dblink>
+<dblink><dblink-db>BIGG</dblink-db>
+<dblink-oid>40260</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://bigg.ucsd.edu/universal/metabolites/40260</dblink-URL>
+</dblink>
+<dblink><dblink-db>CHEMSPIDER</dblink-db>
+<dblink-oid>4573915</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.chemspider.com/4573915</dblink-URL>
+</dblink>
+<dblink><dblink-db>CHEBI</dblink-db>
+<dblink-oid>16630</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16630</dblink-URL>
+</dblink>
+<dblink><dblink-db>PUBCHEM</dblink-db>
+<dblink-oid>5460360</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?cid=5460360</dblink-URL>
+</dblink>
+<dblink><dblink-db>LIGAND-CPD</dblink-db>
+<dblink-oid>C02637</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.genome.ad.jp/dbget-bin/www_bget?C02637</dblink-URL>
+</dblink>
+<monoisotopic-mw datatype='float' units='Daltons'>172.03717</monoisotopic-mw>
+<appears-in-right-side-of><Reaction resource='getxml?ARA:SHIKIMATE-5-DEHYDROGENASE-RXN' orgid='ARA' frameid='SHIKIMATE-5-DEHYDROGENASE-RXN'/><Reaction resource='getxml?ARA:3-DEHYDROQUINATE-DEHYDRATASE-RXN' orgid='ARA' frameid='3-DEHYDROQUINATE-DEHYDRATASE-RXN'/></appears-in-right-side-of>
+<gibbs-0 datatype='float' units='kcal/mol'>-106.394226</gibbs-0>
+<molecular-weight datatype='float' units='Daltons'>171.129</molecular-weight>
+<inchi datatype='string'>InChI=1S/C7H8O5/c8-4-1-3(7(11)12)2-5(9)6(4)10/h1,5-6,9-10H,2H2,(H,11,12)/p-1/t5-,6-/m1/s1</inchi>
+<synonym datatype='string'>3-dehydroshikimic acid</synonym>
+<synonym datatype='string'>5-dehydroshikimic acid</synonym>
+<synonym datatype='string'>5-dehydroshikimate</synonym>
+<common-name datatype='string'>3-dehydroshikimate</common-name>
+<appears-in-left-side-of><Reaction resource='getxml?ARA:RXN-12131' orgid='ARA' frameid='RXN-12131'/></appears-in-left-side-of>
+</Compound>
+</ptools-xml>

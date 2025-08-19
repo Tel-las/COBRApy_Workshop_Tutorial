@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='26.0' xml:base='http://pmn.plantcyc.org/getxml?ARA:3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P'><metadata><url>http://pmn.plantcyc.org/</url>
+<service_name>getxml</service_name>
+<query>ARA:3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P</query>
+<num_results>1</num_results>
+<PGDB orgid='ARA' version='17.2.0'><species datatype='string'>Arabidopsis thaliana</species>
+<strain datatype='string'>col</strain>
+</PGDB>
+</metadata>
+<Compound ID='ARA:3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P' orgid='ARA' frameid='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P' detail='full'><cml><molecule id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P' title='3-deoxy-D-arabino-heptulosonate+7-phosphate' formalCharge='-3'><atomArray><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom1' elementType='C' x2='-45226.0' y2='5259.0'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom2' elementType='C' x2='-16648.0' y2='5259.0'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom3' elementType='C' x2='-38081.0' y2='1134.0'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom4' elementType='C' x2='-52371.0' y2='1134.0'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom5' elementType='C' x2='-23793.0' y2='1134.0'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom6' elementType='C' x2='-30937.0' y2='5259.0'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom7' elementType='C' x2='-59516.0' y2='5259.0'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom8' elementType='O' x2='-38081.0' y2='-7116.0'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom9' elementType='O' x2='-52371.0' y2='-7116.0'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom10' elementType='O' x2='-23793.0' y2='-7116.0'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom11' elementType='O' x2='-30937.0' y2='13509.0'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom12' elementType='O' x2='-66659.0' y2='1134.0' formalCharge='-1'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom13' elementType='O' x2='-59516.0' y2='13509.0'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom14' elementType='O' x2='6996.0' y2='1134.0' formalCharge='-1'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom15' elementType='O' x2='-1254.0' y2='9383.0'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom16' elementType='O' x2='-1254.0' y2='-7116.0' formalCharge='-1'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom17' elementType='O' x2='-9504.0' y2='1134.0'/><atom id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom18' elementType='P' x2='-1254.0' y2='1134.0'/></atomArray>
+<bondArray><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond1' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom18 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom17' order='1'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond2' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom17 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom2' order='1'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond3' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom2 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom5' order='1'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond4' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom5 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom6' order='1'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond5' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom6 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom3' order='1'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond6' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom3 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom1' order='1'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond7' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom1 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom4' order='1'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond8' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom4 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom7' order='1'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond9' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom7 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom12' order='1'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond10' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom18 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom14' order='1'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond11' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom18 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom15' order='2'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond12' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom18 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom16' order='1'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond13' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom5 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom10' order='1'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond14' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom6 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom11' order='1'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond15' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom3 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom8' order='1'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond16' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom4 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom9' order='2'/><bond id='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-bond17' atomRefs='3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom7 3-DEOXY-D-ARABINO-HEPTULOSONATE-7-P-atom13' order='2'/></bondArray>
+<formula concise='C 7 H 10 O 10 P 1'/><float title='molecularWeight' units='g/mol'>285.124</float>
+<string title='smiles'>C(=O)([O-])C(=O)C[C@@H](O)[C@H](O)[C@H](O)COP([O-])(=O)[O-]</string>
+</molecule>
+</cml>
+<inchi-key datatype='string'>InChIKey=PJWIPEXIFFQAQZ-PUFIMZNGSA-K</inchi-key>
+<dblink><dblink-db>BIGG</dblink-db>
+<dblink-oid>2dda7p</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://bigg.ucsd.edu/universal/metabolites/2dda7p</dblink-URL>
+</dblink>
+<dblink><dblink-db>BIGG</dblink-db>
+<dblink-oid>44349</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://bigg.ucsd.edu/universal/metabolites/44349</dblink-URL>
+</dblink>
+<dblink><dblink-db>CHEBI</dblink-db>
+<dblink-oid>58394</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:58394</dblink-URL>
+</dblink>
+<dblink><dblink-db>PUBCHEM</dblink-db>
+<dblink-oid>5460215</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?cid=5460215</dblink-URL>
+</dblink>
+<dblink><dblink-db>LIGAND-CPD</dblink-db>
+<dblink-oid>C04691</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.genome.ad.jp/dbget-bin/www_bget?C04691</dblink-URL>
+</dblink>
+<dblink><dblink-db>CAS</dblink-db>
+<dblink-oid>2627-73-8</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.commonchemistry.org/ChemicalDetail.aspx?ref=2627-73-8</dblink-URL>
+</dblink>
+<monoisotopic-mw datatype='float' units='Daltons'>288.02463</monoisotopic-mw>
+<appears-in-right-side-of><Reaction resource='getxml?ARA:DAHPSYN-RXN' orgid='ARA' frameid='DAHPSYN-RXN'/></appears-in-right-side-of>
+<gibbs-0 datatype='float' units='kcal/mol'>-369.15732</gibbs-0>
+<molecular-weight datatype='float' units='Daltons'>285.124</molecular-weight>
+<inchi datatype='string'>InChI=1S/C7H13O10P/c8-3(1-4(9)7(12)13)6(11)5(10)2-17-18(14,15)16/h3,5-6,8,10-11H,1-2H2,(H,12,13)(H2,14,15,16)/p-3/t3-,5-,6+/m1/s1</inchi>
+<synonym datatype='string'>3-deoxy-D-arabino-hept-2-ulosonate 7-phosphate</synonym>
+<synonym datatype='string'>3-deoxy-D-arabino-heptulosonate-7-P</synonym>
+<synonym datatype='string'>3-deoxy-arabino-heptulosonate 7-phosphate</synonym>
+<synonym datatype='string'>3-deoxy-arabino-heptulosonate-7-P</synonym>
+<synonym datatype='string'>2-dehydro-3-deoxy-D-arabino-heptonate 7-phosphate</synonym>
+<synonym datatype='string'>3-deoxy-D-arabino-hept-2-ulosonate-7-phosphate</synonym>
+<synonym datatype='string'>3-deoxy-arabino-heptulonate 7-phosphate</synonym>
+<synonym datatype='string'>DAHP</synonym>
+<common-name datatype='string'>3-deoxy-D-arabino-heptulosonate 7-phosphate</common-name>
+<appears-in-left-side-of><Reaction resource='getxml?ARA:3-DEHYDROQUINATE-SYNTHASE-RXN' orgid='ARA' frameid='3-DEHYDROQUINATE-SYNTHASE-RXN'/></appears-in-left-side-of>
+</Compound>
+</ptools-xml>

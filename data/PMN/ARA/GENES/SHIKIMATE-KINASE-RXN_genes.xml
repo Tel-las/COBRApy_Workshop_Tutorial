@@ -1,0 +1,58 @@
+<ptools-xml ptools-version="26.0" xml:base="http://pmn.plantcyc.org/apixml?fn=genes-of-reaction%26id=ARA:SHIKIMATE-KINASE-RXN%26detail=FULL">
+  <metadata>
+    <url>http://pmn.plantcyc.org/</url>
+    <service_name>apixml</service_name>
+    <query>fn=genes-of-reaction&amp;id=ARA:SHIKIMATE-KINASE-RXN&amp;detail=FULL</query>
+    <num_results>2</num_results>
+    <PGDB orgid="ARA" version="17.2.0">
+      <species datatype="string">Arabidopsis thaliana</species>
+      <strain datatype="string">col</strain>
+    </PGDB>
+  </metadata>
+  <Gene ID="ARA:AT4G39540" orgid="ARA" frameid="AT4G39540" detail="full">
+    <parent>
+      <Gene resource="getxml?ARA:Unclassified-Genes" orgid="ARA" frameid="Unclassified-Genes" class="true" />
+    </parent>
+    <replicon>
+      <Genetic-Element resource="getxml?ARA:CHROMOSOME-4" orgid="ARA" frameid="CHROMOSOME-4" />
+    </replicon>
+    <product>
+      <Protein resource="getxml?ARA:AT4G39540-MONOMER" orgid="ARA" frameid="AT4G39540-MONOMER" />
+    </product>
+    <component-of />
+    <left-end-position datatype="integer">18378227</left-end-position>
+    <centisome-position datatype="float" units="CENTISOMES">98.8872</centisome-position>
+    <dblink>
+      <dblink-db>TAIR</dblink-db>
+      <dblink-oid>AT4G39540</dblink-oid>
+      <dblink-relationship>unification</dblink-relationship>
+      <dblink-URL>http://www.arabidopsis.org/servlets/TairObject?type=locus&amp;name=AT4G39540</dblink-URL>
+    </dblink>
+    <common-name datatype="string">SK2</common-name>
+    <accession-1 datatype="string">AT4G39540</accession-1>
+    <right-end-position datatype="integer">18380411</right-end-position>
+  </Gene>
+  <Gene ID="ARA:AT2G21940" orgid="ARA" frameid="AT2G21940" detail="full">
+    <parent>
+      <Gene resource="getxml?ARA:Unclassified-Genes" orgid="ARA" frameid="Unclassified-Genes" class="true" />
+    </parent>
+    <replicon>
+      <Genetic-Element resource="getxml?ARA:CHROMOSOME-2" orgid="ARA" frameid="CHROMOSOME-2" />
+    </replicon>
+    <product>
+      <Protein resource="getxml?ARA:AT2G21940-MONOMER" orgid="ARA" frameid="AT2G21940-MONOMER" />
+    </product>
+    <component-of />
+    <left-end-position datatype="integer">9357632</left-end-position>
+    <centisome-position datatype="float" units="CENTISOMES">47.48775</centisome-position>
+    <dblink>
+      <dblink-db>TAIR</dblink-db>
+      <dblink-oid>AT2G21940</dblink-oid>
+      <dblink-relationship>unification</dblink-relationship>
+      <dblink-URL>http://www.arabidopsis.org/servlets/TairObject?type=locus&amp;name=AT2G21940</dblink-URL>
+    </dblink>
+    <common-name datatype="string">SK1</common-name>
+    <accession-1 datatype="string">AT2G21940</accession-1>
+    <right-end-position datatype="integer">9360311</right-end-position>
+  </Gene>
+</ptools-xml>

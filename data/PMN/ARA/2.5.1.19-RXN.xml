@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='26.0' xml:base='http://pmn.plantcyc.org/getxml?ARA:2.5.1.19-RXN'><metadata><url>http://pmn.plantcyc.org/</url>
+<service_name>getxml</service_name>
+<query>ARA:2.5.1.19-RXN</query>
+<num_results>1</num_results>
+<PGDB orgid='ARA' version='17.2.0'><species datatype='string'>Arabidopsis thaliana</species>
+<strain datatype='string'>col</strain>
+</PGDB>
+</metadata>
+<Reaction ID='ARA:2.5.1.19-RXN' orgid='ARA' frameid='2.5.1.19-RXN' detail='full'><parent><Reaction resource='getxml?ARA:Chemical-Reactions' orgid='ARA' frameid='Chemical-Reactions' class='true'/></parent>
+<parent><Reaction resource='getxml?ARA:Small-Molecule-Reactions' orgid='ARA' frameid='Small-Molecule-Reactions' class='true'/></parent>
+<right><Compound resource='getxml?ARA:3-ENOLPYRUVYL-SHIKIMATE-5P' orgid='ARA' frameid='3-ENOLPYRUVYL-SHIKIMATE-5P'/></right>
+<right><Compound resource='getxml?ARA:Pi' orgid='ARA' frameid='Pi'/></right>
+<physiologically-relevant datatype='boolean'>true</physiologically-relevant>
+<reaction-direction>LEFT-TO-RIGHT</reaction-direction>
+<gibbs-0 datatype='float' units='kcal/mol'>5.195862</gibbs-0>
+<enzymatic-reaction><Enzymatic-Reaction ID='ARA:ENZRXNQT-26285' orgid='ARA' frameid='ENZRXNQT-26285' detail='low'><enzyme><Protein resource='getxml?ARA:AT1G48860-MONOMER' orgid='ARA' frameid='AT1G48860-MONOMER'/></enzyme>
+<reaction><Reaction resource='#ARA:2.5.1.19-RXN' orgid='ARA' frameid='2.5.1.19-RXN'/></reaction>
+<common-name datatype='string'>3-phosphoshikimate 1-carboxyvinyltransferase</common-name>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='ARA:ENZRXNQT-5099' orgid='ARA' frameid='ENZRXNQT-5099' detail='low'><enzyme><Protein resource='getxml?ARA:AT2G45300-MONOMER' orgid='ARA' frameid='AT2G45300-MONOMER'/></enzyme>
+<synonym datatype='string'>5-enolpyruvylshikimate-3-phosphate synthase</synonym>
+<reaction><Reaction resource='#ARA:2.5.1.19-RXN' orgid='ARA' frameid='2.5.1.19-RXN'/></reaction>
+<common-name datatype='string'>3-phosphoshikimate 1-carboxyvinyltransferase</common-name>
+</Enzymatic-Reaction>
+</enzymatic-reaction>
+<synonym datatype='string'>3-enol-pyruvoylshikimate-5-phosphate synthase</synonym>
+<ec-number>EC-2.5.1.19<official>T</official>
+</ec-number>
+<in-pathway><Pathway resource='getxml?ARA:PWY-6163' orgid='ARA' frameid='PWY-6163'/></in-pathway>
+<left><Compound resource='getxml?ARA:SHIKIMATE-5P' orgid='ARA' frameid='SHIKIMATE-5P'/></left>
+<left><Compound resource='getxml?ARA:PHOSPHO-ENOL-PYRUVATE' orgid='ARA' frameid='PHOSPHO-ENOL-PYRUVATE'/></left>
+</Reaction>
+</ptools-xml>

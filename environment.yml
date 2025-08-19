@@ -1,0 +1,21 @@
+name: gcb2023
+channels:
+- defaults
+- bioconda
+- conda-forge
+- jasonb857
+dependencies:
+- black
+- conda-forge::cobra
+- bioconda::escher
+- jasonb857::ipywidgets
+- jupyter
+- conda-forge::jupyter_contrib_nbextensions
+- jupytext
+- matplotlib
+- mypy
+- pynvim
+- python
+- ruff
+- pip:
+  - https://pypi.anaconda.org/scambord/simple/cobramod/1.1.2.dev0/cobramod-1.1.2.dev0-py3-none-any.whl

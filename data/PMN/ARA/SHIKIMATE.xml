@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='26.0' xml:base='http://pmn.plantcyc.org/getxml?ARA:SHIKIMATE'><metadata><url>http://pmn.plantcyc.org/</url>
+<service_name>getxml</service_name>
+<query>ARA:SHIKIMATE</query>
+<num_results>1</num_results>
+<PGDB orgid='ARA' version='17.2.0'><species datatype='string'>Arabidopsis thaliana</species>
+<strain datatype='string'>col</strain>
+</PGDB>
+</metadata>
+<Compound ID='ARA:SHIKIMATE' orgid='ARA' frameid='SHIKIMATE' detail='full'><cml><molecule id='SHIKIMATE' title='shikimate' formalCharge='-1'><atomArray><atom id='SHIKIMATE-atom1' elementType='C' x2='52450.0' y2='-79370.0'/><atom id='SHIKIMATE-atom2' elementType='C' x2='-90450.0' y2='-79370.0'/><atom id='SHIKIMATE-atom3' elementType='C' x2='-19000.0' y2='-120620.0'/><atom id='SHIKIMATE-atom4' elementType='C' x2='52450.0' y2='3130.0'/><atom id='SHIKIMATE-atom5' elementType='C' x2='-90450.0' y2='3140.0'/><atom id='SHIKIMATE-atom6' elementType='C' x2='-19000.0' y2='44390.0'/><atom id='SHIKIMATE-atom7' elementType='C' x2='-19000.0' y2='-203110.0'/><atom id='SHIKIMATE-atom8' elementType='O' x2='123900.0' y2='44380.0'/><atom id='SHIKIMATE-atom9' elementType='O' x2='-161890.0' y2='44370.0'/><atom id='SHIKIMATE-atom10' elementType='O' x2='-18990.0' y2='126870.0'/><atom id='SHIKIMATE-atom11' elementType='O' x2='52440.0' y2='-244360.0'/><atom id='SHIKIMATE-atom12' elementType='O' x2='-90440.0' y2='-244360.0' formalCharge='-1'/></atomArray>
+<bondArray><bond id='SHIKIMATE-bond1' atomRefs='SHIKIMATE-atom4 SHIKIMATE-atom6' order='1'/><bond id='SHIKIMATE-bond2' atomRefs='SHIKIMATE-atom4 SHIKIMATE-atom1' order='1'/><bond id='SHIKIMATE-bond3' atomRefs='SHIKIMATE-atom4 SHIKIMATE-atom8' order='1'/><bond id='SHIKIMATE-bond4' atomRefs='SHIKIMATE-atom5 SHIKIMATE-atom9' order='1'/><bond id='SHIKIMATE-bond5' atomRefs='SHIKIMATE-atom6 SHIKIMATE-atom5' order='1'/><bond id='SHIKIMATE-bond6' atomRefs='SHIKIMATE-atom12 SHIKIMATE-atom7' order='1'/><bond id='SHIKIMATE-bond7' atomRefs='SHIKIMATE-atom1 SHIKIMATE-atom3' order='2'/><bond id='SHIKIMATE-bond8' atomRefs='SHIKIMATE-atom7 SHIKIMATE-atom3' order='1'/><bond id='SHIKIMATE-bond9' atomRefs='SHIKIMATE-atom5 SHIKIMATE-atom2' order='1'/><bond id='SHIKIMATE-bond10' atomRefs='SHIKIMATE-atom3 SHIKIMATE-atom2' order='1'/><bond id='SHIKIMATE-bond11' atomRefs='SHIKIMATE-atom6 SHIKIMATE-atom10' order='1'/><bond id='SHIKIMATE-bond12' atomRefs='SHIKIMATE-atom11 SHIKIMATE-atom7' order='2'/></bondArray>
+<formula concise='C 7 H 9 O 5'/><float title='molecularWeight' units='g/mol'>173.145</float>
+<string title='smiles'>C1(/[C@@H](O)[C@@H](O)[C@@H](CC(/C(=O)[O-])=1)O)</string>
+<string title='systematicName'>3,4,5-trihydroxy-1-cyclohexene-1-carboxylate</string>
+</molecule>
+</cml>
+<inchi-key datatype='string'>InChIKey=JXOHGGNKMLTUBP-HSUXUTPPSA-M</inchi-key>
+<dblink><dblink-db>REFMET</dblink-db>
+<dblink-oid>Shikimic acid</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>https://www.metabolomicsworkbench.org/databases/refmet/refmet_details.php?REFMET_NAME=Shikimic acid</dblink-URL>
+</dblink>
+<dblink><dblink-db>BIGG</dblink-db>
+<dblink-oid>skm</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://bigg.ucsd.edu/universal/metabolites/skm</dblink-URL>
+</dblink>
+<dblink><dblink-db>HMDB</dblink-db>
+<dblink-oid>HMDB03070</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.hmdb.ca/metabolites/HMDB03070</dblink-URL>
+</dblink>
+<dblink><dblink-db>BIGG</dblink-db>
+<dblink-oid>35144</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://bigg.ucsd.edu/universal/metabolites/35144</dblink-URL>
+</dblink>
+<dblink><dblink-db>CHEMSPIDER</dblink-db>
+<dblink-oid>5414360</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.chemspider.com/5414360</dblink-URL>
+</dblink>
+<dblink><dblink-db>CHEBI</dblink-db>
+<dblink-oid>36208</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:36208</dblink-URL>
+</dblink>
+<dblink><dblink-db>PUBCHEM</dblink-db>
+<dblink-oid>7057976</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?cid=7057976</dblink-URL>
+</dblink>
+<dblink><dblink-db>LIGAND-CPD</dblink-db>
+<dblink-oid>C00493</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.genome.ad.jp/dbget-bin/www_bget?C00493</dblink-URL>
+</dblink>
+<dblink><dblink-db>CAS</dblink-db>
+<dblink-oid>138-59-0</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.commonchemistry.org/ChemicalDetail.aspx?ref=138-59-0</dblink-URL>
+</dblink>
+<monoisotopic-mw datatype='float' units='Daltons'>174.05283</monoisotopic-mw>
+<appears-in-right-side-of><Reaction resource='getxml?ARA:RXN-2621' orgid='ARA' frameid='RXN-2621'/></appears-in-right-side-of>
+<comment datatype='string'>Metabolite profiling provides evidence that Arabidopsis thaliana leaf tissue contains a metabolite that can be mapped to this compound (&lt;A href=&quot; http://www.plantmetabolomics.org &quot;&gt;NSF2010 Metabolomics&lt;/A&gt;). The metabolite was detected using the following platforms: Shulaev-LCMS,Fiehn (see &lt;A href=&quot;http://lab.bcb.iastate.edu/projects/plantmetabolomics/General/protocols.php&quot;&gt;protocols &lt;/A&gt;).</comment>
+<gibbs-0 datatype='float' units='kcal/mol'>-90.86198</gibbs-0>
+<molecular-weight datatype='float' units='Daltons'>173.145</molecular-weight>
+<inchi datatype='string'>InChI=1S/C7H10O5/c8-4-1-3(7(11)12)2-5(9)6(4)10/h1,4-6,8-10H,2H2,(H,11,12)/p-1/t4-,5-,6-/m1/s1</inchi>
+<systematic-name datatype='string'>3,4,5-trihydroxy-1-cyclohexene-1-carboxylate</systematic-name>
+<synonym datatype='string'>shikimic acid</synonym>
+<synonym datatype='string'>(3R,4S,5R)--3,4,5-trihydroxycyclohex-1-ene-1-carboxylate</synonym>
+<common-name datatype='string'>shikimate</common-name>
+<appears-in-left-side-of><Reaction resource='getxml?ARA:SHIKIMATE-5-DEHYDROGENASE-RXN' orgid='ARA' frameid='SHIKIMATE-5-DEHYDROGENASE-RXN'/><Reaction resource='getxml?ARA:2.3.1.133-RXN' orgid='ARA' frameid='2.3.1.133-RXN'/><Reaction resource='getxml?ARA:SHIKIMATE-KINASE-RXN' orgid='ARA' frameid='SHIKIMATE-KINASE-RXN'/></appears-in-left-side-of>
+</Compound>
+</ptools-xml>

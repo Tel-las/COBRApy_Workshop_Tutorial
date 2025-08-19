@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='26.0' xml:base='http://pmn.plantcyc.org/getxml?ARA:SHIKIMATE-5P'><metadata><url>http://pmn.plantcyc.org/</url>
+<service_name>getxml</service_name>
+<query>ARA:SHIKIMATE-5P</query>
+<num_results>1</num_results>
+<PGDB orgid='ARA' version='17.2.0'><species datatype='string'>Arabidopsis thaliana</species>
+<strain datatype='string'>col</strain>
+</PGDB>
+</metadata>
+<Compound ID='ARA:SHIKIMATE-5P' orgid='ARA' frameid='SHIKIMATE-5P' detail='full'><cml><molecule id='SHIKIMATE-5P' title='shikimate+3-phosphate' formalCharge='-3'><atomArray><atom id='SHIKIMATE-5P-atom1' elementType='C' x2='19414.0' y2='-10205.0'/><atom id='SHIKIMATE-5P-atom2' elementType='C' x2='33703.0' y2='-10205.0'/><atom id='SHIKIMATE-5P-atom3' elementType='C' x2='26559.0' y2='-14330.0'/><atom id='SHIKIMATE-5P-atom4' elementType='C' x2='19414.0' y2='-1955.0'/><atom id='SHIKIMATE-5P-atom5' elementType='C' x2='33704.0' y2='-1956.0'/><atom id='SHIKIMATE-5P-atom6' elementType='C' x2='26559.0' y2='2170.0'/><atom id='SHIKIMATE-5P-atom7' elementType='C' x2='26559.0' y2='-22580.0'/><atom id='SHIKIMATE-5P-atom8' elementType='O' x2='12269.0' y2='2170.0'/><atom id='SHIKIMATE-5P-atom9' elementType='O' x2='26559.0' y2='10420.0'/><atom id='SHIKIMATE-5P-atom10' elementType='O' x2='19414.0' y2='-26705.0' formalCharge='-1'/><atom id='SHIKIMATE-5P-atom11' elementType='O' x2='33703.0' y2='-26705.0'/><atom id='SHIKIMATE-5P-atom12' elementType='O' x2='57348.0' y2='2169.0' formalCharge='-1'/><atom id='SHIKIMATE-5P-atom13' elementType='O' x2='49099.0' y2='-6081.0' formalCharge='-1'/><atom id='SHIKIMATE-5P-atom14' elementType='O' x2='49099.0' y2='10418.0'/><atom id='SHIKIMATE-5P-atom15' elementType='O' x2='40849.0' y2='2169.0'/><atom id='SHIKIMATE-5P-atom16' elementType='P' x2='49099.0' y2='2169.0'/></atomArray>
+<bondArray><bond id='SHIKIMATE-5P-bond1' atomRefs='SHIKIMATE-5P-atom5 SHIKIMATE-5P-atom6' order='1'/><bond id='SHIKIMATE-5P-bond2' atomRefs='SHIKIMATE-5P-atom6 SHIKIMATE-5P-atom4' order='1'/><bond id='SHIKIMATE-5P-bond3' atomRefs='SHIKIMATE-5P-atom4 SHIKIMATE-5P-atom1' order='1'/><bond id='SHIKIMATE-5P-bond4' atomRefs='SHIKIMATE-5P-atom1 SHIKIMATE-5P-atom3' order='1'/><bond id='SHIKIMATE-5P-bond5' atomRefs='SHIKIMATE-5P-atom3 SHIKIMATE-5P-atom2' order='2'/><bond id='SHIKIMATE-5P-bond6' atomRefs='SHIKIMATE-5P-atom5 SHIKIMATE-5P-atom2' order='1'/><bond id='SHIKIMATE-5P-bond7' atomRefs='SHIKIMATE-5P-atom3 SHIKIMATE-5P-atom7' order='1'/><bond id='SHIKIMATE-5P-bond8' atomRefs='SHIKIMATE-5P-atom7 SHIKIMATE-5P-atom10' order='1'/><bond id='SHIKIMATE-5P-bond9' atomRefs='SHIKIMATE-5P-atom7 SHIKIMATE-5P-atom11' order='2'/><bond id='SHIKIMATE-5P-bond10' atomRefs='SHIKIMATE-5P-atom5 SHIKIMATE-5P-atom15' order='1'/><bond id='SHIKIMATE-5P-bond11' atomRefs='SHIKIMATE-5P-atom15 SHIKIMATE-5P-atom16' order='1'/><bond id='SHIKIMATE-5P-bond12' atomRefs='SHIKIMATE-5P-atom16 SHIKIMATE-5P-atom12' order='1'/><bond id='SHIKIMATE-5P-bond13' atomRefs='SHIKIMATE-5P-atom16 SHIKIMATE-5P-atom13' order='1'/><bond id='SHIKIMATE-5P-bond14' atomRefs='SHIKIMATE-5P-atom6 SHIKIMATE-5P-atom9' order='1'/><bond id='SHIKIMATE-5P-bond15' atomRefs='SHIKIMATE-5P-atom4 SHIKIMATE-5P-atom8' order='1'/><bond id='SHIKIMATE-5P-bond16' atomRefs='SHIKIMATE-5P-atom16 SHIKIMATE-5P-atom14' order='2'/></bondArray>
+<formula concise='C 7 H 8 O 8 P 1'/><float title='molecularWeight' units='g/mol'>251.109</float>
+<string title='smiles'>C(=O)([O-])C1(\C[C@@H](O)[C@H](O)[C@H](OP(=O)([O-])[O-])/C=1)</string>
+</molecule>
+</cml>
+<common-name datatype='string'>shikimate 3-phosphate</common-name>
+<appears-in-left-side-of><Reaction resource='getxml?ARA:2.5.1.19-RXN' orgid='ARA' frameid='2.5.1.19-RXN'/></appears-in-left-side-of>
+<inchi-key datatype='string'>InChIKey=QYOJSKGCWNAKGW-PBXRRBTRSA-K</inchi-key>
+<dblink><dblink-db>BIGG</dblink-db>
+<dblink-oid>skm5p</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://bigg.ucsd.edu/universal/metabolites/skm5p</dblink-URL>
+</dblink>
+<dblink><dblink-db>BIGG</dblink-db>
+<dblink-oid>41343</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://bigg.ucsd.edu/universal/metabolites/41343</dblink-URL>
+</dblink>
+<dblink><dblink-db>CHEBI</dblink-db>
+<dblink-oid>145989</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:145989</dblink-URL>
+</dblink>
+<dblink><dblink-db>PUBCHEM</dblink-db>
+<dblink-oid>14506806</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?cid=14506806</dblink-URL>
+</dblink>
+<dblink><dblink-db>LIGAND-CPD</dblink-db>
+<dblink-oid>C03175</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.genome.ad.jp/dbget-bin/www_bget?C03175</dblink-URL>
+</dblink>
+<monoisotopic-mw datatype='float' units='Daltons'>254.01915</monoisotopic-mw>
+<appears-in-right-side-of><Reaction resource='getxml?ARA:SHIKIMATE-KINASE-RXN' orgid='ARA' frameid='SHIKIMATE-KINASE-RXN'/></appears-in-right-side-of>
+<comment datatype='string'>Metabolite profiling provides evidence that Arabidopsis thaliana leaf tissue contains a metabolite that can be mapped to this compound (&lt;A href=&quot; http://www.plantmetabolomics.org &quot;&gt;NSF2010 Metabolomics&lt;/A&gt;). Samples were subjected to LC-MS analysis and compound identities were assigned in the Shulaev lab (see &lt;A href=&quot;http://lab.bcb.iastate.edu/projects/plantmetabolomics/General/protocols.php&quot;&gt;protocols &lt;/A&gt;).</comment>
+<gibbs-0 datatype='float' units='kcal/mol'>-316.12955</gibbs-0>
+<molecular-weight datatype='float' units='Daltons'>251.109</molecular-weight>
+<inchi datatype='string'>InChI=1S/C7H11O8P/c8-4-1-3(7(10)11)2-5(6(4)9)15-16(12,13)14/h2,4-6,8-9H,1H2,(H,10,11)(H2,12,13,14)/p-3/t4-,5-,6+/m1/s1</inchi>
+<synonym datatype='string'>shikimate 5-phosphate</synonym>
+<synonym datatype='string'>shikimate-5-phosphate</synonym>
+<synonym datatype='string'>shikimate-5-P</synonym>
+<synonym datatype='string'>3-phosphoshikimate</synonym>
+<synonym datatype='string'>shikimate-3-P</synonym>
+<regulates><Regulation ID='ARA:REG-8585' orgid='ARA' frameid='REG-8585' detail='low'><parent><Regulation resource='getxml?ARA:Regulation-of-Enzyme-Activity' orgid='ARA' frameid='Regulation-of-Enzyme-Activity' class='true'/></parent>
+<regulator><Compound resource='#ARA:SHIKIMATE-5P' orgid='ARA' frameid='SHIKIMATE-5P'/></regulator>
+<mode datatype='string'>-</mode>
+</Regulation>
+</regulates>
+</Compound>
+</ptools-xml>

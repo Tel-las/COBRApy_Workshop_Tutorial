@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='26.0' xml:base='http://pmn.plantcyc.org/getxml?ARA:3-ENOLPYRUVYL-SHIKIMATE-5P'><metadata><url>http://pmn.plantcyc.org/</url>
+<service_name>getxml</service_name>
+<query>ARA:3-ENOLPYRUVYL-SHIKIMATE-5P</query>
+<num_results>1</num_results>
+<PGDB orgid='ARA' version='17.2.0'><species datatype='string'>Arabidopsis thaliana</species>
+<strain datatype='string'>col</strain>
+</PGDB>
+</metadata>
+<Compound ID='ARA:3-ENOLPYRUVYL-SHIKIMATE-5P' orgid='ARA' frameid='3-ENOLPYRUVYL-SHIKIMATE-5P' detail='full'><cml><molecule id='3-ENOLPYRUVYL-SHIKIMATE-5P' title='5-enolpyruvoyl-shikimate+3-phosphate' formalCharge='-4'><atomArray><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom1' elementType='C' x2='5124.0' y2='-13323.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom2' elementType='C' x2='19414.0' y2='-13324.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom3' elementType='C' x2='33702.0' y2='-13323.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom4' elementType='C' x2='5124.0' y2='-5073.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom5' elementType='C' x2='26558.0' y2='-17448.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom6' elementType='C' x2='19414.0' y2='-5074.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom7' elementType='C' x2='33703.0' y2='-5074.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom8' elementType='C' x2='26558.0' y2='-949.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom9' elementType='C' x2='-2020.0' y2='-948.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom10' elementType='C' x2='26558.0' y2='-25698.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom11' elementType='O' x2='26558.0' y2='7301.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom12' elementType='O' x2='-9165.0' y2='-5073.0' formalCharge='-1'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom13' elementType='O' x2='-2020.0' y2='7301.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom14' elementType='O' x2='19413.0' y2='-29823.0' formalCharge='-1'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom15' elementType='O' x2='33702.0' y2='-29823.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom16' elementType='O' x2='57346.0' y2='-949.0' formalCharge='-1'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom17' elementType='O' x2='49098.0' y2='-9200.0' formalCharge='-1'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom18' elementType='O' x2='49098.0' y2='7300.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom19' elementType='O' x2='12269.0' y2='-948.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom20' elementType='O' x2='40847.0' y2='-949.0'/><atom id='3-ENOLPYRUVYL-SHIKIMATE-5P-atom21' elementType='P' x2='49097.0' y2='-950.0'/></atomArray>
+<bondArray><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond1' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom7 3-ENOLPYRUVYL-SHIKIMATE-5P-atom8' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond2' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom8 3-ENOLPYRUVYL-SHIKIMATE-5P-atom6' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond3' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom6 3-ENOLPYRUVYL-SHIKIMATE-5P-atom2' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond4' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom2 3-ENOLPYRUVYL-SHIKIMATE-5P-atom5' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond5' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom5 3-ENOLPYRUVYL-SHIKIMATE-5P-atom3' order='2'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond6' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom7 3-ENOLPYRUVYL-SHIKIMATE-5P-atom3' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond7' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom5 3-ENOLPYRUVYL-SHIKIMATE-5P-atom10' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond8' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom10 3-ENOLPYRUVYL-SHIKIMATE-5P-atom14' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond9' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom10 3-ENOLPYRUVYL-SHIKIMATE-5P-atom15' order='2'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond10' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom7 3-ENOLPYRUVYL-SHIKIMATE-5P-atom20' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond11' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom20 3-ENOLPYRUVYL-SHIKIMATE-5P-atom21' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond12' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom21 3-ENOLPYRUVYL-SHIKIMATE-5P-atom16' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond13' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom21 3-ENOLPYRUVYL-SHIKIMATE-5P-atom17' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond14' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom8 3-ENOLPYRUVYL-SHIKIMATE-5P-atom11' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond15' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom6 3-ENOLPYRUVYL-SHIKIMATE-5P-atom19' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond16' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom21 3-ENOLPYRUVYL-SHIKIMATE-5P-atom18' order='2'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond17' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom19 3-ENOLPYRUVYL-SHIKIMATE-5P-atom4' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond18' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom4 3-ENOLPYRUVYL-SHIKIMATE-5P-atom9' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond19' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom4 3-ENOLPYRUVYL-SHIKIMATE-5P-atom1' order='2'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond20' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom9 3-ENOLPYRUVYL-SHIKIMATE-5P-atom12' order='1'/><bond id='3-ENOLPYRUVYL-SHIKIMATE-5P-bond21' atomRefs='3-ENOLPYRUVYL-SHIKIMATE-5P-atom9 3-ENOLPYRUVYL-SHIKIMATE-5P-atom13' order='2'/></bondArray>
+<formula concise='C 10 H 9 O 10 P 1'/><float title='molecularWeight' units='g/mol'>320.149</float>
+<string title='smiles'>C=C(C(=O)[O-])O[C@@H]1(CC(/C(=O)[O-])=C\[C@@H](OP(=O)([O-])[O-])[C@@H](O)1)</string>
+</molecule>
+</cml>
+<common-name datatype='string'>5-enolpyruvoyl-shikimate 3-phosphate</common-name>
+<appears-in-left-side-of><Reaction resource='getxml?ARA:CHORISMATE-SYNTHASE-RXN' orgid='ARA' frameid='CHORISMATE-SYNTHASE-RXN'/></appears-in-left-side-of>
+<inchi-key datatype='string'>InChIKey=QUTYKIXIUDQOLK-PRJMDXOYSA-J</inchi-key>
+<dblink><dblink-db>BIGG</dblink-db>
+<dblink-oid>3psme</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://bigg.ucsd.edu/universal/metabolites/3psme</dblink-URL>
+</dblink>
+<dblink><dblink-db>PUBCHEM</dblink-db>
+<dblink-oid>14506801</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?cid=14506801</dblink-URL>
+</dblink>
+<dblink><dblink-db>PUBCHEM</dblink-db>
+<dblink-oid>25201435</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?cid=25201435</dblink-URL>
+</dblink>
+<dblink><dblink-db>CHEBI</dblink-db>
+<dblink-oid>57701</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:57701</dblink-URL>
+</dblink>
+<dblink><dblink-db>PUBCHEM</dblink-db>
+<dblink-oid>14506801</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?cid=14506801</dblink-URL>
+</dblink>
+<dblink><dblink-db>LIGAND-CPD</dblink-db>
+<dblink-oid>C01269</dblink-oid>
+<dblink-relationship>unification</dblink-relationship>
+<dblink-URL>http://www.genome.ad.jp/dbget-bin/www_bget?C01269</dblink-URL>
+</dblink>
+<monoisotopic-mw datatype='float' units='Daltons'>324.02463</monoisotopic-mw>
+<appears-in-right-side-of><Reaction resource='getxml?ARA:2.5.1.19-RXN' orgid='ARA' frameid='2.5.1.19-RXN'/></appears-in-right-side-of>
+<gibbs-0 datatype='float' units='kcal/mol'>-351.82288</gibbs-0>
+<molecular-weight datatype='float' units='Daltons'>320.149</molecular-weight>
+<inchi datatype='string'>InChI=1S/C10H13O10P/c1-4(9(12)13)19-6-2-5(10(14)15)3-7(8(6)11)20-21(16,17)18/h3,6-8,11H,1-2H2,(H,12,13)(H,14,15)(H2,16,17,18)/p-4/t6-,7-,8+/m1/s1</inchi>
+<synonym datatype='string'>5-enolpyruvyl-shikimate 3-phosphate</synonym>
+<synonym datatype='string'>3-enolpyruvyl-shikimate 5-phosphate</synonym>
+<synonym datatype='string'>EPSP</synonym>
+<synonym datatype='string'>3-enolpyruvyl-shikimate-5-phosphate</synonym>
+<synonym datatype='string'>3-enolpyruvyl-shikimate-5-P</synonym>
+<synonym datatype='string'>5-O-(1-carboxyvinyl)-3-phosphoshikimate</synonym>
+</Compound>
+</ptools-xml>
